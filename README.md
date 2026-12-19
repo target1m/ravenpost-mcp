@@ -1,5 +1,7 @@
 # Ravenpost
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-target1m-ravenpost-mcp-e7e85591/badge.svg)](https://www.tensorblock.co/mcp/servers/github-target1m-ravenpost-mcp-e7e85591)
+
 Schedule and publish social media posts from Claude. [Ravenpost](https://ravenpo.st/)
 is a social media scheduler for content creators, influencers and agencies:
 write a post once, send it to Instagram, TikTok, X, LinkedIn, Threads, Bluesky,
